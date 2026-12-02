@@ -43,6 +43,14 @@ const GIFTS = [
     details: "",
     image: "img/Mando.jpg",
     link: "https://www.amazon.es/dp/B0D72RQCFZ"
+  },
+  {
+    name: "Funda para la switch",
+    category: "Juegos",
+    price: "25.99 €",
+    details: "",
+    image: "img/Funda_Switch.jpg",
+    link: "https://amzn.eu/d/0faeeA97"
   }
 
   
@@ -152,3 +160,13 @@ for (const category of [ALL, ...new Set(GIFTS.map(g => g.category))]) {
 }
 
 show(ALL);
+
+// Tarjeta de bienvenida: se cierra con el botón, con Esc o pulsando fuera
+const welcome = document.querySelector("#welcome");
+welcome.addEventListener("click", event => {
+  const box = welcome.getBoundingClientRect();
+  const inside = event.clientX >= box.left && event.clientX <= box.right &&
+    event.clientY >= box.top && event.clientY <= box.bottom;
+  if (event.target === welcome && !inside) welcome.close();
+});
+welcome.showModal();

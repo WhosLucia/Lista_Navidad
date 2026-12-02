@@ -178,7 +178,7 @@ body{
 .gift-details{
   width:100%;
   padding:10px 12px;
-  background:var(--olive);
+  background:var(--pink);
   border-radius:8px;
   font-size:.9rem
 }
@@ -230,9 +230,74 @@ body{
   margin:0
 }
 
+/* Tarjeta de bienvenida */
+.welcome{
+  width:min(360px,calc(100% - 32px));
+  padding:28px;
+  color:var(--ink);
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow:0 12px 40px #2b0f1080;
+  text-align:center
+}
+
+.welcome[open]{
+  animation:welcome-in .5s ease-out
+}
+
+.welcome::backdrop{
+  background:#2b0f10a6
+}
+
+.welcome-image{
+  border-radius:50%
+}
+
+.welcome-title{
+  margin:12px 0 8px;
+  color:var(--red);
+  font-size:1.8rem;
+  line-height:1.2
+}
+
+.welcome p{
+  margin:0 0 20px
+}
+
+.welcome-button{
+  padding:10px 22px;
+  color:var(--paper);
+  background:var(--red);
+  border:0;
+  border-radius:8px;
+  font:inherit;
+  cursor:pointer
+}
+
+.welcome-button:hover{
+  background:var(--ink)
+}
+
+.welcome-button:focus-visible{
+  outline:3px solid var(--line);
+  outline-offset:2px
+}
+
+@keyframes welcome-in{
+  from{
+    opacity:0;
+    transform:translateY(24px) scale(.95)
+  }
+}
+
 /* Sin animaciones si la persona lo pide en su dispositivo */
 @media (prefers-reduced-motion:reduce){
   .gift-inner{
     transition:none
+  }
+
+  .welcome[open]{
+    animation:none
   }
 }
