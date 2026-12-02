@@ -51,6 +51,22 @@ const GIFTS = [
     details: "",
     image: "img/Funda_Switch.jpg",
     link: "https://amzn.eu/d/0faeeA97"
+  }, 
+  {
+    name: "Soporte para uñas postizas",
+    category: "Manicura",
+    price: "9.99 €",
+    details: "Soporte para poder practicar haciendo uñitas",
+    image: "img/Soporte_Uñas.jpg",
+    link: "https://amzn.eu/d/05nfbrlk"
+  },
+  {
+    name: "Maletín manicura",
+    category: "Manicura",
+    price: "20.99 €",
+    details: "Un maletín para tener todas mis cosas guardadas en el mismo sitio ",
+    image: "img/Maletin_Uñas.jpg",
+    link: "https://amzn.eu/d/0eaiS549"
   }
 
   
