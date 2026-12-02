@@ -150,9 +150,9 @@ body{
   flex-direction:column;
   align-items:center;
   justify-content:safe center;
-  gap:14px;
+  gap:8px;
   overflow:auto;
-  padding:20px;
+  padding:12px;
   text-align:center;
   overflow-wrap:anywhere;
   transform:rotateY(180deg)
@@ -164,7 +164,7 @@ body{
 
 .gift-name{
   margin:0;
-  font-size:1.4rem;
+  font-size:1.25rem;
   line-height:1.2
 }
 
@@ -289,6 +289,128 @@ body{
     opacity:0;
     transform:translateY(24px) scale(.95)
   }
+}
+
+/* Participar en un regalo */
+.gift-badge{
+  position:absolute;
+  top:12px;
+  left:12px;
+  padding:4px 12px;
+  color:var(--ink);
+  background:var(--olive);
+  border-radius:99px;
+  font-size:.85rem;
+  font-weight:bold
+}
+
+.gift-badge[hidden]{
+  display:none
+}
+
+.gift-join{
+  padding:8px 16px;
+  color:var(--red);
+  background:transparent;
+  border:1px solid var(--red);
+  border-radius:8px;
+  font:inherit;
+  cursor:pointer
+}
+
+.gift-join:hover{
+  background:var(--pink)
+}
+
+.gift-join:focus-visible,.join button:focus-visible,.join-input:focus-visible{
+  outline:3px solid var(--line);
+  outline-offset:2px
+}
+
+.join{
+  overflow-wrap:anywhere
+}
+
+.join button:disabled{
+  opacity:.5;
+  cursor:wait
+}
+
+.join-title{
+  margin:0 0 14px;
+  color:var(--red);
+  font-size:1.4rem;
+  line-height:1.2
+}
+
+.welcome .join-text,.welcome .join-notice{
+  margin:0 0 12px
+}
+
+.join-notice{
+  color:var(--red);
+  font-weight:bold
+}
+
+.join-notice:empty{
+  display:none
+}
+
+.join-bar{
+  width:100%;
+  height:14px;
+  margin-bottom:12px;
+  accent-color:var(--red)
+}
+
+.join-people{
+  margin:0 0 16px;
+  padding:0;
+  list-style:none
+}
+
+.join-person{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:6px 0;
+  border-bottom:1px solid var(--pink);
+  text-align:left
+}
+
+.join-form{
+  display:grid;
+  gap:12px
+}
+
+.join-field{
+  display:grid;
+  gap:4px;
+  text-align:left
+}
+
+.join-input{
+  width:100%;
+  padding:8px 10px;
+  color:var(--ink);
+  background:#fffaf0;
+  border:1px solid var(--line);
+  border-radius:8px;
+  font:inherit
+}
+
+.join-close,.join-remove{
+  padding:6px 10px;
+  color:var(--ink);
+  background:none;
+  border:0;
+  font:inherit;
+  text-decoration:underline;
+  cursor:pointer
+}
+
+.join-close{
+  margin-top:12px
 }
 
 /* Sin animaciones si la persona lo pide en su dispositivo */

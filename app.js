@@ -3,6 +3,7 @@
 // image: ruta de una foto, por ejemplo "img/libro.jpg"
 // link: dirección de la tienda, por ejemplo "https://..."
 // details: talla, color, modelo... Usa \n para saltar de línea
+// id: ponlo solo si cambias un nombre y alguien ya participa. Escribe ahí el nombre antiguo
 const GIFTS = [
   {
     name: "El Profesor Layton y el Nuevo Mundo a Vapor",
@@ -125,6 +126,7 @@ function makeCard(gift) {
   close.type = "button";
   close.setAttribute("aria-label", `Volver a la foto de ${gift.name}`);
   back.append(close);
+  addParticipation(front, back, gift);
 
   // "inert" evita que se pueda pulsar la cara escondida
   function flip(open) {
